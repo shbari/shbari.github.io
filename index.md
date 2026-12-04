@@ -249,10 +249,10 @@ description: "Specially Appointed Assistant Professor (Research) at Tohoku Unive
   <input type="checkbox" id="nav-toggle" class="nav-toggle">
   <label for="nav-toggle" class="nav-toggle-label">☰ Menu</label>
   <div class="navbar-links">
-    <a href="news">News</a>
-    <a href="publications">Publications</a>
-    <a href="cv">CV</a>
-  </div>
+  <a href="News/">News</a>
+  <a href="publications">Publications</a>
+  <a href="cv">CV</a>
+</div>
 </div>
 
 <!-- Header / Profile Section -->
@@ -299,7 +299,7 @@ description: "Specially Appointed Assistant Professor (Research) at Tohoku Unive
   </a>
 
   <!-- News Card -->
-  <a href="news" class="flashcard">
+  <a href="News/" class="flashcard">
     <div>
       <div class="card-tag tag-news">Latest Update</div>
       <h3>News</h3>
