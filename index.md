@@ -119,7 +119,7 @@ description: "Specially Appointed Assistant Professor (Research) at Tohoku Unive
 
   /* ── EDITORIAL ACADEMIC BIO (TYPST-STYLE JUSTIFICATION) ── */
   .bio-section {
-    max-width: 680px;
+    max-width: 760px;
     margin: 2rem auto 2.5rem auto;
     padding: 1.75rem 0;
     border-top: 1px solid var(--border-color);
@@ -146,12 +146,12 @@ description: "Specially Appointed Assistant Professor (Research) at Tohoku Unive
     }
   }
 
-  /* ── INTERACTIVE FLASHCARD GRID (2-Card Layout) ── */
+  /* ── INTERACTIVE FLASHCARD GRID (Equal 2-Card Layout) ── */
   .card-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
     gap: 1.5rem;
-    max-width: 680px;
+    max-width: 760px;
     margin: 2rem auto;
   }
 
@@ -249,10 +249,10 @@ description: "Specially Appointed Assistant Professor (Research) at Tohoku Unive
   <input type="checkbox" id="nav-toggle" class="nav-toggle">
   <label for="nav-toggle" class="nav-toggle-label">☰ Menu</label>
   <div class="navbar-links">
-  <a href="News/">News</a>
-  <a href="publications">Publications</a>
-  <a href="cv">CV</a>
-</div>
+    <a href="News/">News</a>
+    <a href="publications">Publications</a>
+    <a href="cv">CV</a>
+  </div>
 </div>
 
 <!-- Header / Profile Section -->
@@ -284,7 +284,7 @@ description: "Specially Appointed Assistant Professor (Research) at Tohoku Unive
   </p>
 </section>
 
-<!-- Directory / Interactive Flashcards Grid (2 Cards) -->
+<!-- Directory / Interactive Flashcards Grid (2 Equal-Width Cards) -->
 <main class="card-grid">
   <!-- Publications Card -->
   <a href="publications" class="flashcard">
@@ -332,7 +332,6 @@ description: "Specially Appointed Assistant Professor (Research) at Tohoku Unive
       const firstLi = doc.querySelector('ol li');
       if (firstLi) {
         const clone = firstLi.cloneNode(true);
-        // Remove the trailing [pdf] or [Link] anchor tag so the whole card stays cleanly clickable
         clone.querySelectorAll('a').forEach(a => a.remove());
         const citation = clone.textContent.trim().replace(/\s+/g, ' ');
         if (citation.length > 20) {
