@@ -298,11 +298,12 @@ description: "Specially Appointed Assistant Professor (Research) at Tohoku Unive
   </p>
 
   <!-- Social & Credentials Badges -->
+<!-- Social & Credentials Badges -->
   <div class="badge-row">
-    <a href="https://orcid.org/0000-0003-2635-2146" target="_blank"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat&logo=orcid&logoColor=white" alt="ORCID"></a>
-    <a href="https://www.researchgate.net/profile/Sheikh-Hefzul-Bari" target="_blank"><img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=flat&logo=researchgate&logoColor=white" alt="ResearchGate"></a>
-    <a href="https://scholar.google.com/citations?user=6c-lCXEAAAAJ&hl=en" target="_blank"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
-    <a href="https://www.linkedin.com/in/shbari" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+    <a href="https://orcid.org/0000-0003-2635-2146" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat&logo=orcid&logoColor=white" alt="ORCID"></a>
+    <a href="https://www.researchgate.net/profile/Sheikh-Hefzul-Bari" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=flat&logo=researchgate&logoColor=white" alt="ResearchGate"></a>
+    <a href="https://scholar.google.com/citations?user=6c-lCXEAAAAJ&hl=en" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
+    <a href="https://www.linkedin.com/in/shbari" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
     <a href="mailto:bari.sheikh.hefzul.d5@tohoku.ac.jp"><img src="https://img.shields.io/badge/Get_in_touch-EA4335?style=flat&logo=gmail&logoColor=white" alt="Get in touch"></a>
     <a href="cv"><img src="https://img.shields.io/badge/CV-6D28D9?style=flat&logo=document&logoColor=white" alt="Curriculum Vitae"></a>
   </div>
