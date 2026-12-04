@@ -163,7 +163,7 @@ description: "Specially Appointed Assistant Professor (Research) at Tohoku Unive
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    min-height: 160px;
+    min-height: 185px;
     text-decoration: none !important;
     color: var(--text-color) !important;
     box-shadow: var(--card-shadow);
@@ -202,16 +202,29 @@ description: "Specially Appointed Assistant Professor (Research) at Tohoku Unive
   .flashcard h3 {
     font-size: 1.2rem;
     font-weight: 700;
-    margin: 0 0 0.45rem 0 !important;
+    margin: 0 0 0.5rem 0 !important;
     color: var(--heading-color);
     border-bottom: none !important;
   }
 
   .flashcard p {
-    font-size: 0.875rem;
+    font-size: 0.86rem;
     color: var(--subtext-color);
     line-height: 1.55;
     margin: 0;
+  }
+
+  .card-cta {
+    display: inline-block;
+    margin-top: 1.1rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--link-color);
+    transition: transform 0.2s ease;
+  }
+
+  .flashcard:hover .card-cta {
+    transform: translateX(4px);
   }
 
   .award-pill {
@@ -276,10 +289,13 @@ description: "Specially Appointed Assistant Professor (Research) at Tohoku Unive
   <!-- Publications Card -->
   <a href="publications" class="flashcard">
     <div>
-      <div class="card-tag tag-publications">Selected Output</div>
+      <div class="card-tag tag-publications">Latest Publication</div>
       <h3>Publications</h3>
+      <p id="latest-pub-text">
+        Ugajin R, Yokoo Y, Sayama T, Bari, SH. and Leong C. (2026). Improving Rainfall-Runoff-Inundation Model for realistic representations of main river with levees. <em>Hydrological Research Letters</em>, 20(2), pp.127&ndash;134.
+      </p>
     </div>
-    <p>Peer-reviewed articles on fluvial sediment transport, hydro-climatic extremes, and hydrological modeling.</p>
+    <span class="card-cta">View all publications &rarr;</span>
   </a>
 
   <!-- News Card -->
@@ -287,11 +303,12 @@ description: "Specially Appointed Assistant Professor (Research) at Tohoku Unive
     <div>
       <div class="card-tag tag-news">Latest Update</div>
       <h3>News</h3>
+      <p>
+        <span class="award-pill">🏆 Honored</span><br>
+        Received the <strong>Japan Society of Hydrology and Water Resources (JSHWR) Award</strong>.
+      </p>
     </div>
-    <p>
-      <span class="award-pill">🏆 Honored</span><br>
-      Received the <strong>Japan Society of Hydrology and Water Resources (JSHWR) Award</strong>.
-    </p>
+    <span class="card-cta">Read all news &rarr;</span>
   </a>
 </main>
 
@@ -304,3 +321,24 @@ description: "Specially Appointed Assistant Professor (Research) at Tohoku Unive
     <small>Last updated: 5 December 2026</small>
   </p>
 </div>
+
+<!-- Auto-sync Latest Publication from publications.md -->
+<script>
+  fetch('publications')
+    .then(response => response.text())
+    .then(html => {
+      const parser = new DOMParser();
+      const doc = parser.parseFromString(html, 'text/html');
+      const firstLi = doc.querySelector('ol li');
+      if (firstLi) {
+        const clone = firstLi.cloneNode(true);
+        // Remove the trailing [pdf] or [Link] anchor tag so the whole card stays cleanly clickable
+        clone.querySelectorAll('a').forEach(a => a.remove());
+        const citation = clone.textContent.trim().replace(/\s+/g, ' ');
+        if (citation.length > 20) {
+          document.getElementById('latest-pub-text').textContent = citation;
+        }
+      }
+    })
+    .catch(() => {});
+</script>
