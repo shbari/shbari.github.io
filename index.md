@@ -1,6 +1,14 @@
 ---
 title: "Sheikh Hefzul Bari"
+description: "Specially Appointed Assistant Professor (Research) at Tohoku University studying suspended sediment dynamics, climate change, compound flooding, and river continuum."
 ---
+
+<!-- Social & SEO Meta Tags -->
+<meta property="og:title" content="Sheikh Hefzul Bari | Hydrologist & Researcher">
+<meta property="og:description" content="Specially Appointed Assistant Professor (Research) at Tohoku University. Research on suspended sediment dynamics, climate change, and compound flooding.">
+<meta property="og:image" content="https://shbari.github.io/images/profile.jpeg">
+<meta property="og:url" content="https://shbari.github.io/">
+<meta name="twitter:card" content="summary">
 
 <style>
   /* ── LIGHT THEME VARIABLES (PRIMARY DEFAULT) ── */
@@ -10,11 +18,11 @@ title: "Sheikh Hefzul Bari"
     --heading-color: #1f2328;
     --subtext-color: #57606a;
     --link-color: #0366d6;
-    --border-color: #e1e4e8;
+    --border-color: #e5e7eb;
     --card-bg: #ffffff;
-    --card-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    --card-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
     --card-hover-border: #0366d6;
-    --card-hover-shadow: 0 12px 24px rgba(3, 102, 214, 0.12);
+    --card-hover-shadow: 0 10px 24px rgba(3, 102, 214, 0.12);
     --footer-text: #666666;
   }
 
@@ -26,11 +34,11 @@ title: "Sheikh Hefzul Bari"
       --heading-color: #f0f6fc;
       --subtext-color: #8b949e;
       --link-color: #58a6ff;
-      --border-color: #30363d;
+      --border-color: #262c34;
       --card-bg: #161b22;
       --card-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
       --card-hover-border: #58a6ff;
-      --card-hover-shadow: 0 12px 24px rgba(88, 166, 255, 0.2);
+      --card-hover-shadow: 0 10px 24px rgba(88, 166, 255, 0.18);
       --footer-text: #8b949e;
     }
   }
@@ -49,9 +57,9 @@ title: "Sheikh Hefzul Bari"
     justify-content: flex-end; 
     gap: 20px; 
     padding: 10px 0; 
-    font-size: 1.0em; 
+    font-size: 0.98em; 
     flex-wrap: wrap; 
-    margin-bottom: 25px; 
+    margin-bottom: 28px; 
   }
   .navbar a { 
     text-decoration: none; 
@@ -60,7 +68,7 @@ title: "Sheikh Hefzul Bari"
   }
   .navbar a:hover { text-decoration: underline; }
   .nav-toggle, .nav-toggle-label { display: none; }
-  .navbar-links { display: flex; gap: 20px; }
+  .navbar-links { display: flex; gap: 24px; }
   
   /* Mobile Navigation */
   @media (max-width: 768px) {
@@ -70,7 +78,7 @@ title: "Sheikh Hefzul Bari"
       cursor: pointer; 
       padding: 6px 10px; 
       border: 1px solid var(--border-color); 
-      border-radius: 4px; 
+      border-radius: 6px; 
       margin-left: auto; 
       user-select: none; 
       color: var(--text-color);
@@ -79,13 +87,72 @@ title: "Sheikh Hefzul Bari"
     .nav-toggle:checked + .nav-toggle-label + .navbar-links { display: flex; }
   }
 
-  /* ── INTERACTIVE FLASHCARD GRID (Balanced 2-Card Layout) ── */
+  /* ── HERO & BADGE ROW ── */
+  .hero-section {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  .profile-avatar {
+    border-radius: 50%;
+    margin-bottom: 14px;
+    border: 2px solid var(--border-color);
+    object-fit: cover;
+  }
+  .badge-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 16px;
+  }
+  .badge-row a {
+    display: inline-flex;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+  }
+  .badge-row a:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+  }
+  .badge-row img {
+    border-radius: 4px;
+  }
+
+  /* ── EDITORIAL ACADEMIC BIO (TYPST-STYLE JUSTIFICATION) ── */
+  .bio-section {
+    max-width: 680px;
+    margin: 2rem auto 2.5rem auto;
+    padding: 1.75rem 0;
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+    scroll-margin-top: 80px;
+  }
+  .bio-section p {
+    font-size: 1.03rem;
+    line-height: 1.8;
+    color: var(--text-color);
+    text-align: justify;
+    text-justify: inter-word;
+    -webkit-hyphens: auto;
+    hyphens: auto;
+    text-wrap: pretty;
+    margin: 0;
+  }
+
+  /* Prevent stretched spaces on very narrow phone screens */
+  @media (max-width: 480px) {
+    .bio-section p {
+      text-align: left;
+      hyphens: none;
+    }
+  }
+
+  /* ── INTERACTIVE FLASHCARD GRID (2-Card Layout) ── */
   .card-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 1.5rem;
-    width: 100%;
-    margin: 2.5rem 0;
+    max-width: 680px;
+    margin: 2rem auto;
   }
 
   .flashcard {
@@ -96,53 +163,46 @@ title: "Sheikh Hefzul Bari"
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    min-height: 170px;
+    min-height: 160px;
     text-decoration: none !important;
     color: var(--text-color) !important;
     box-shadow: var(--card-shadow);
-    transition: transform 0.3s cubic-bezier(0.25, 1, 0.5, 1), 
-                box-shadow 0.3s cubic-bezier(0.25, 1, 0.5, 1), 
-                border-color 0.3s ease,
-                background-color 0.3s ease;
-    animation: card-float 6s ease-in-out infinite;
-    scroll-margin-top: 80px;
+    transition: transform 0.25s cubic-bezier(0.25, 1, 0.5, 1), 
+                box-shadow 0.25s cubic-bezier(0.25, 1, 0.5, 1), 
+                border-color 0.25s ease,
+                background-color 0.25s ease;
   }
 
-  /* Staggered Floating Delays */
-  .flashcard:nth-child(1) { animation-delay: 0s; }
-  .flashcard:nth-child(2) { animation-delay: 1.5s; }
-
   .flashcard:hover {
-    transform: translateY(-8px) scale(1.01);
+    transform: translateY(-5px);
     border-color: var(--card-hover-border);
     box-shadow: var(--card-hover-shadow);
-    animation-play-state: paused;
   }
 
   .card-tag {
     align-self: flex-start;
-    font-size: 0.7rem;
+    font-size: 0.68rem;
     font-weight: 700;
     text-transform: uppercase;
-    letter-spacing: 0.05em;
-    padding: 0.2rem 0.5rem;
+    letter-spacing: 0.06em;
+    padding: 0.2rem 0.55rem;
     border-radius: 4px;
-    margin-bottom: 0.8rem;
+    margin-bottom: 0.75rem;
   }
 
   /* Distinct Tags */
-  .tag-research { background-color: rgba(3, 102, 214, 0.15); color: #0366d6; }
-  .tag-news { background-color: rgba(40, 167, 69, 0.15); color: #28a745; }
+  .tag-publications { background-color: rgba(3, 102, 214, 0.12); color: #0366d6; }
+  .tag-news { background-color: rgba(40, 167, 69, 0.12); color: #28a745; }
 
   @media (prefers-color-scheme: dark) {
-    .tag-research { color: #58a6ff; }
+    .tag-publications { color: #58a6ff; }
     .tag-news { color: #56d364; }
   }
 
   .flashcard h3 {
-    font-size: 1.25rem;
+    font-size: 1.2rem;
     font-weight: 700;
-    margin: 0 0 0.4rem 0 !important;
+    margin: 0 0 0.45rem 0 !important;
     color: var(--heading-color);
     border-bottom: none !important;
   }
@@ -150,18 +210,24 @@ title: "Sheikh Hefzul Bari"
   .flashcard p {
     font-size: 0.875rem;
     color: var(--subtext-color);
-    line-height: 1.45;
+    line-height: 1.55;
     margin: 0;
   }
 
-  @keyframes card-float {
-    0%, 100% { transform: translateY(0px); }
-    50% { transform: translateY(-5px); }
+  .award-pill {
+    display: inline-block;
+    background-color: #d97706;
+    color: #ffffff;
+    font-size: 0.65rem;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 3px;
+    text-transform: uppercase;
+    margin-bottom: 4px;
   }
 
   /* Clean Theme Overrides */
   h1, h2, h3 { color: var(--heading-color); border-bottom: none !important; }
-  h2 { scroll-margin-top: 80px; }
   hr { display: none !important; }
 </style>
 
@@ -170,20 +236,17 @@ title: "Sheikh Hefzul Bari"
   <input type="checkbox" id="nav-toggle" class="nav-toggle">
   <label for="nav-toggle" class="nav-toggle-label">☰ Menu</label>
   <div class="navbar-links">
-    <a href="#about">About</a>
-    <a href="Research">Research</a>
-    <a href="News">News</a>
+    <a href="news">News</a>
     <a href="publications">Publications</a>
-    <a href="talks">Talks</a>
     <a href="cv">CV</a>
   </div>
 </div>
 
 <!-- Header / Profile Section -->
-<div style="text-align: center;">
-  <img src="images/profile.jpeg" alt="Sheikh Hefzul Bari" width="160" style="border-radius: 50%; margin-bottom: 10px;">
+<div class="hero-section">
+  <img src="images/profile.jpeg" alt="Sheikh Hefzul Bari" width="150" height="150" class="profile-avatar">
   
-  <h1 style="font-weight: 700; margin-top: -10px;">Sheikh Hefzul Bari</h1>
+  <h1 style="font-weight: 700; margin-top: -4px;">Sheikh Hefzul Bari</h1>
   
   <p>
     <strong>Specially Appointed Assistant Professor (Research)</strong>, Tohoku University, Japan<br>
@@ -191,66 +254,53 @@ title: "Sheikh Hefzul Bari"
   </p>
 
   <!-- Social & Credentials Badges -->
-  <a href="https://orcid.org/0000-0003-2635-2146" target="_blank"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat&logo=orcid&logoColor=white" alt="ORCID"></a>
-  <a href="https://www.researchgate.net/profile/Sheikh-Hefzul-Bari" target="_blank"><img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=flat&logo=researchgate&logoColor=white" alt="ResearchGate"></a>
-  <a href="https://scholar.google.com/citations?user=6c-lCXEAAAAJ&hl=en" target="_blank"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
-  <a href="https://www.linkedin.com/in/shbari" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:bari.sheikh.hefzul.d5@tohoku.ac.jp"><img src="https://img.shields.io/badge/Get_in_touch-EA4335?style=flat&logo=gmail&logoColor=white" alt="Get in touch"></a>
-  <a href="cv"><img src="https://img.shields.io/badge/CV-6D28D9?style=flat&logo=document&logoColor=white" alt="Curriculum Vitae"></a>
+  <div class="badge-row">
+    <a href="https://orcid.org/0000-0003-2635-2146" target="_blank"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat&logo=orcid&logoColor=white" alt="ORCID"></a>
+    <a href="https://www.researchgate.net/profile/Sheikh-Hefzul-Bari" target="_blank"><img src="https://img.shields.io/badge/ResearchGate-00CCBB?style=flat&logo=researchgate&logoColor=white" alt="ResearchGate"></a>
+    <a href="https://scholar.google.com/citations?user=6c-lCXEAAAAJ&hl=en" target="_blank"><img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
+    <a href="https://www.linkedin.com/in/shbari" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+    <a href="mailto:bari.sheikh.hefzul.d5@tohoku.ac.jp"><img src="https://img.shields.io/badge/Get_in_touch-EA4335?style=flat&logo=gmail&logoColor=white" alt="Get in touch"></a>
+    <a href="cv"><img src="https://img.shields.io/badge/CV-6D28D9?style=flat&logo=document&logoColor=white" alt="Curriculum Vitae"></a>
+  </div>
 </div>
 
----
-
-<!-- About Section -->
-<h2 id="about">About</h2>
-
-<div style="text-align: justify;">
-I study hydrology and fluvial&ndash;coastal systems in a changing climate, focusing on how hydrological and geomorphological processes shape suspended sediment dynamics from mountain headwaters to river mouths. My research also explores extreme events, with the aim of developing data-driven hazard assessment tools and resilience-oriented adaptation strategies. To achieve this, I use observational and large-ensemble climate simulation data. I am currently working as a <strong>Specially Appointed Assistant Professor at Tohoku University</strong>.
-</div>
-
----
+<!-- Bio Section (Minimal Editorial Framing) -->
+<section id="about" class="bio-section" lang="en">
+  <p>
+    I study hydrology and fluvial&ndash;coastal systems in a changing climate, focusing on how hydrological and geomorphological processes shape suspended sediment dynamics from mountain headwaters to river mouths. My research also explores extreme events, with the aim of developing data-driven hazard assessment tools and resilience-oriented adaptation strategies. To achieve this, I use observational and large-ensemble climate simulation data. I am currently working as a <strong>Specially Appointed Assistant Professor at Tohoku University</strong>.
+  </p>
+</section>
 
 <!-- Directory / Interactive Flashcards Grid (2 Cards) -->
 <main class="card-grid">
-  <!-- Research Card -->
+  <!-- Publications Card -->
   <a href="publications" class="flashcard">
     <div>
-      <div class="card-tag tag-research">Focus Areas</div>
-      <h3>Research</h3>
+      <div class="card-tag tag-publications">Selected Output</div>
+      <h3>Publications</h3>
     </div>
-    <p>Hydro-sediment analysis, sediment dynamics, and compound flooding under changing climate.</p>
+    <p>Peer-reviewed articles on fluvial sediment transport, hydro-climatic extremes, and hydrological modeling.</p>
   </a>
 
   <!-- News Card -->
-  <a href="News" class="flashcard">
+  <a href="news" class="flashcard">
     <div>
       <div class="card-tag tag-news">Latest Update</div>
       <h3>News</h3>
     </div>
     <p>
-      <span style="
-        background-color: #d97706; 
-        color: #ffffff; 
-        font-size: 0.65rem; 
-        font-weight: 700; 
-        padding: 2px 6px; 
-        border-radius: 3px; 
-        text-transform: uppercase; 
-        margin-right: 4px;
-        vertical-align: middle;
-      ">RCCC 2026</span><br>
-      I have joined Regional Climate Change Conference (RCCC) 2026 in Bangkok where <strong>I convened</strong> a special session titled Future Fluvial Sediment Transport and Adaptation.</p>
+      <span class="award-pill">🏆 Honored</span><br>
+      Received the <strong>Japan Society of Hydrology and Water Resources (JSHWR) Award</strong>.
+    </p>
   </a>
 </main>
 
----
-
 <!-- Footer -->
-<div style="text-align: center; margin-top: 40px; font-size: 0.9em; color: var(--footer-text);">
+<div style="text-align: center; margin-top: 44px; font-size: 0.88em; color: var(--footer-text);">
   <p style="margin-bottom: 6px;">
     &copy; 2026 Sheikh Hefzul Bari. All rights reserved.
   </p>
   <p style="margin: 0;">
-    <small>Last updated: 23 Oct. 2026</small>
+    <small>Last updated: 5 December 2026</small>
   </p>
 </div>
