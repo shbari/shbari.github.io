@@ -258,8 +258,7 @@ description: "Specially Appointed Assistant Professor (Research) at Tohoku Unive
     .bio-section p {
       font-size: 0.96rem;
       line-height: 1.68;
-      text-align: left;
-      hyphens: none;
+
     }
     .card-grid {
       gap: 1rem;
