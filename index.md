@@ -117,10 +117,10 @@ description: "Specially Appointed Assistant Professor (Research) at Tohoku Unive
     border-radius: 4px;
   }
 
-  /* ── EDITORIAL ACADEMIC BIO (TYPST-STYLE JUSTIFICATION) ── */
+  /* ── EDITORIAL ACADEMIC BIO (FULL THEME WIDTH + TYPST JUSTIFICATION) ── */
   .bio-section {
-    max-width: 760px;
-    margin: 2rem auto 2.5rem auto;
+    width: 100%;
+    margin: 2rem 0 2.5rem 0;
     padding: 1.75rem 0;
     border-top: 1px solid var(--border-color);
     border-bottom: 1px solid var(--border-color);
@@ -146,13 +146,13 @@ description: "Specially Appointed Assistant Professor (Research) at Tohoku Unive
     }
   }
 
-  /* ── INTERACTIVE FLASHCARD GRID (Equal 2-Card Layout) ── */
+  /* ── INTERACTIVE FLASHCARD GRID (Full Theme Width, Balanced 2-Card Layout) ── */
   .card-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 1.5rem;
-    max-width: 760px;
-    margin: 2rem auto;
+    width: 100%;
+    margin: 2.5rem 0;
   }
 
   .flashcard {
