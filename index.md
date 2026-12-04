@@ -44,6 +44,10 @@ description: "Specially Appointed Assistant Professor (Research) at Tohoku Unive
   }
 
   /* Base Styles */
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
   body {
     background-color: var(--bg-color);
     color: var(--text-color);
@@ -72,18 +76,29 @@ description: "Specially Appointed Assistant Professor (Research) at Tohoku Unive
   
   /* Mobile Navigation */
   @media (max-width: 768px) {
-    .navbar { justify-content: space-between; }
+    .navbar { justify-content: space-between; margin-bottom: 20px; }
     .nav-toggle-label { 
       display: block; 
       cursor: pointer; 
-      padding: 6px 10px; 
+      padding: 6px 12px; 
       border: 1px solid var(--border-color); 
       border-radius: 6px; 
       margin-left: auto; 
       user-select: none; 
       color: var(--text-color);
+      font-size: 0.92rem;
     }
-    .navbar-links { display: none; flex-direction: column; width: 100%; margin-top: 8px; }
+    .navbar-links { 
+      display: none; 
+      flex-direction: column; 
+      width: 100%; 
+      margin-top: 10px; 
+      padding: 10px 14px;
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      background-color: var(--card-bg);
+      gap: 12px;
+    }
     .nav-toggle:checked + .nav-toggle-label + .navbar-links { display: flex; }
   }
 
@@ -138,18 +153,10 @@ description: "Specially Appointed Assistant Professor (Research) at Tohoku Unive
     margin: 0;
   }
 
-  /* Prevent stretched spaces on very narrow phone screens */
-  @media (max-width: 480px) {
-    .bio-section p {
-      text-align: left;
-      hyphens: none;
-    }
-  }
-
   /* ── INTERACTIVE FLASHCARD GRID (Full Theme Width, Balanced 2-Card Layout) ── */
   .card-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
     gap: 1.5rem;
     width: 100%;
     margin: 2.5rem 0;
@@ -237,6 +244,31 @@ description: "Specially Appointed Assistant Professor (Research) at Tohoku Unive
     border-radius: 3px;
     text-transform: uppercase;
     margin-bottom: 4px;
+  }
+
+  /* ── MOBILE OPTIMIZATIONS (Phones & Narrow Viewports) ── */
+  @media (max-width: 768px) {
+    .hero-section {
+      margin-bottom: 1.5rem;
+    }
+    .bio-section {
+      margin: 1.5rem 0 1.75rem 0;
+      padding: 1.25rem 0;
+    }
+    .bio-section p {
+      font-size: 0.96rem;
+      line-height: 1.68;
+      text-align: left;
+      hyphens: none;
+    }
+    .card-grid {
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+    .flashcard {
+      padding: 1.25rem;
+      min-height: auto;
+    }
   }
 
   /* Clean Theme Overrides */
